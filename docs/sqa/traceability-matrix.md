@@ -10,7 +10,7 @@
 | Date | Status | Author | Reviewer | Change | Commit |
 | --- | --- | --- | --- | --- | --- |
 | 2026-11-11 | Deprecated | Jens Tirsvad Nielsen | S01 | Initial version | [8bad45b] |
-| 2026-11-16 | Accepted | Jens Tirsvad Nielsen | AI as stand-in for S01 | Added the rows for MIL-005 and the wiki and the review records of the baseline; set the domain of BC-001 and PP-001 to education; added MIL-005 to the downstream links | pending |
+| 2026-11-16 | Accepted | Jens Tirsvad Nielsen | AI as stand-in for S01 | Added the rows for MIL-005 and the wiki and the review records of the baseline; set the domain of BC-001 and PP-001 to education; added MIL-005 to the downstream links | [9599ef4] |
 
 ---
 
@@ -65,3 +65,4 @@ No ADR, TP, DM, UC or design artifacts exist: the tasks are technical. `-` in Up
 [RC-018]: ./reviews/rc-018-project-plan-baseline.md
 [RC-019]: ./reviews/rc-019-milestone-005.md
 [RC-020]: ./reviews/rc-020-wiki-baseline.md
+[9599ef4]: https://git.tirsystem.com/Tirsvad-Udemy-100-days-of-code/071-blog-for-deployment/commit/9599ef446d7b7057f744474eb03bb8aeecc42521

@@ -12,7 +12,7 @@
 | Date | Status | Author | Reviewer | Change | Commit |
 | --- | --- | --- | --- | --- | --- |
 | 2026-11-11 | Deprecated | Jens Tirsvad Nielsen | S01 | Initial version | [8bad45b] |
-| 2026-11-16 | Accepted | Jens Tirsvad Nielsen | AI as stand-in for S01 | Added objective 6, success criterion 6, a scope item, an out-of-scope item, a risk, an assumption and two constraints for the baseline milestone MIL-005; set the PO domain to education; reviewed in autonomous mode, not independent<br>Reviewed in RC-017: Go | pending |
+| 2026-11-16 | Accepted | Jens Tirsvad Nielsen | AI as stand-in for S01 | Added objective 6, success criterion 6, a scope item, an out-of-scope item, a risk, an assumption and two constraints for the baseline milestone MIL-005; set the PO domain to education; reviewed in autonomous mode, not independent<br>Reviewed in RC-017: Go | [9599ef4] |
 
 ---
 
@@ -138,3 +138,4 @@ Proceed — the scope is small, the risks have mitigations and the result is use
 [SA-001]: ./stakeholder-analysis.md
 [PP-001]: ./project-plan.md
 [MIL-005]: ./milestones/mil-005-framework-baseline.md
+[9599ef4]: https://git.tirsystem.com/Tirsvad-Udemy-100-days-of-code/071-blog-for-deployment/commit/9599ef446d7b7057f744474eb03bb8aeecc42521

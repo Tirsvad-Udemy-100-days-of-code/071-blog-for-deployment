@@ -12,7 +12,7 @@
 | Date | Status | Author | Reviewer | Change | Commit |
 | --- | --- | --- | --- | --- | --- |
 | 2026-11-11 | Deprecated | Jens Tirsvad Nielsen | S01 | Initial version | [8bad45b] |
-| 2026-11-16 | Accepted | Jens Tirsvad Nielsen | AI as stand-in for S01 | Added the baseline gateway MIL-005 with its schedule row, scope coverage, dependency, risk and Gantt entries and moved the end date of the plan to 2026-11-17; recorded the domain, the open pull request #30, the prompt log, the missing workflow file, the traceability matrix, the screenshot script, the pre-release pin and the secret-free repository in the Planning Assumptions and Open Issues; filled the milestone column of the four earlier gateways with links to their milestones on the git host; updated the Purpose; set the domain to education; reviewed in autonomous mode, not independent<br>Reviewed in RC-018: Go | pending |
+| 2026-11-16 | Accepted | Jens Tirsvad Nielsen | AI as stand-in for S01 | Added the baseline gateway MIL-005 with its schedule row, scope coverage, dependency, risk and Gantt entries and moved the end date of the plan to 2026-11-17; recorded the domain, the open pull request #30, the prompt log, the missing workflow file, the traceability matrix, the screenshot script, the pre-release pin and the secret-free repository in the Planning Assumptions and Open Issues; filled the milestone column of the four earlier gateways with links to their milestones on the git host; updated the Purpose; set the domain to education; reviewed in autonomous mode, not independent<br>Reviewed in RC-018: Go | [9599ef4] |
 
 ---
 
@@ -107,3 +107,4 @@ A No-Go on a gateway moves every later gateway and the end date by the days need
 [ms-453]: https://git.tirsystem.com/Tirsvad-Udemy-100-days-of-code/071-blog-for-deployment/milestone/453
 [MIL-005]: ./milestones/mil-005-framework-baseline.md
 [ms-592]: https://git.tirsystem.com/Tirsvad-Udemy-100-days-of-code/071-blog-for-deployment/milestone/592
+[9599ef4]: https://git.tirsystem.com/Tirsvad-Udemy-100-days-of-code/071-blog-for-deployment/commit/9599ef446d7b7057f744474eb03bb8aeecc42521
