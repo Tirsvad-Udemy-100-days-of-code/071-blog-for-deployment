@@ -66,3 +66,4 @@ Go - every mandatory criterion passes. Mode: autonomous, not independent; the st
 [SA-001]: ../../stakeholder-analysis.md
 [QC-SA-001]: ../../../framework/qc/artifacts/qc-stakeholder-analysis.md
 [8bad45b]: https://git.tirsystem.com/Tirsvad-Udemy-100-days-of-code/071-blog-for-deployment/commit/8bad45b22a1694dea060d3353738c8a1c65018a8
+[BC-001]: ../../business-case.md

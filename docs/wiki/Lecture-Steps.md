@@ -1,6 +1,6 @@
-# Lecture steps
-
 🌐 **English** · [Dansk](Lecture-Steps-da) · [Bahasa Melayu](Lecture-Steps-ms)
+
+# Lecture steps
 
 ## Step 1: Run the finished blog locally
 

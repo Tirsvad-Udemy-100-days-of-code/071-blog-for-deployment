@@ -1,6 +1,6 @@
-# Persediaan dan jalankan
-
 🌐 [English](Setup-and-Run) · [Dansk](Setup-and-Run-da) · **Bahasa Melayu**
+
+# Persediaan dan jalankan
 
 Python 3.13 atau lebih baharu diperlukan.
 

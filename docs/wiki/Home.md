@@ -1,6 +1,6 @@
-# Blog for deployment
-
 🌐 **English** · [Dansk](Home-da) · [Bahasa Melayu](Home-ms)
+
+# Blog for deployment
 
 Udemy *100 Days of Code*, Day 71: take a Flask blog from the laptop to a deployable container. This wiki explains each lecture step and what it taught.
 

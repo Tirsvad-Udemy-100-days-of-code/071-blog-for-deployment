@@ -1,6 +1,6 @@
-# Lektionens trin
-
 🌐 [English](Lecture-Steps) · **Dansk** · [Bahasa Melayu](Lecture-Steps-ms)
+
+# Lektionens trin
 
 ## Trin 1: Kør den færdige blog lokalt
 
