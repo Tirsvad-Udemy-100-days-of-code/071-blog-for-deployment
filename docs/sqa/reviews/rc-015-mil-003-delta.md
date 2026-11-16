@@ -63,3 +63,4 @@ Go - every mandatory criterion passes. Mode: autonomous, not independent; the st
 [MIL-003]: ../../milestones/mil-003-production-readiness.md
 [QC-MIL-001]: ../../../framework/qc/artifacts/qc-milestones-gateways.md
 [dea2fc9]: https://git.tirsystem.com/Tirsvad-Udemy-100-days-of-code/071-blog-for-deployment/commit/dea2fc94790a3f21037b9411fb903c01c7d0d34a
+[RC-006]: ./rc-006-mil-003.md

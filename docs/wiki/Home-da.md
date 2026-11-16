@@ -1,6 +1,6 @@
-# Blog til udrulning
-
 🌐 [English](Home) · **Dansk** · [Bahasa Melayu](Home-ms)
+
+# Blog til udrulning
 
 Udemy *100 Days of Code*, dag 71: tag en Flask-blog fra den lokale computer til en container, der kan udrulles. Denne wiki forklarer hvert trin i lektionen og hvad det gav os.
 

@@ -1,6 +1,6 @@
-# Setup and run
-
 🌐 **English** · [Dansk](Setup-and-Run-da) · [Bahasa Melayu](Setup-and-Run-ms)
+
+# Setup and run
 
 Python 3.13 or newer is needed.
 

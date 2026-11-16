@@ -1,6 +1,6 @@
-# Langkah kuliah
-
 🌐 [English](Lecture-Steps) · [Dansk](Lecture-Steps-da) · **Bahasa Melayu**
+
+# Langkah kuliah
 
 ## Langkah 1: Jalankan blog yang siap secara setempat
 

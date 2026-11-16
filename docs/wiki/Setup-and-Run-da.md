@@ -1,6 +1,6 @@
-# Opsætning og kørsel
-
 🌐 [English](Setup-and-Run) · **Dansk** · [Bahasa Melayu](Setup-and-Run-ms)
+
+# Opsætning og kørsel
 
 Python 3.13 eller nyere er nødvendig.
 

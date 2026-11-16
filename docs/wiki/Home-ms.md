@@ -1,6 +1,6 @@
-# Blog untuk penempatan
-
 🌐 [English](Home) · [Dansk](Home-da) · **Bahasa Melayu**
+
+# Blog untuk penempatan
 
 Udemy *100 Days of Code*, hari ke-71: bawa blog Flask dari komputer riba ke kontena (container) yang boleh ditempatkan. Wiki ini menerangkan setiap langkah kuliah dan apa yang dipelajari.
 
